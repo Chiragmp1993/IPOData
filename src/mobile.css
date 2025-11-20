@@ -1,0 +1,7 @@
+
+@media (max-width: 768px){
+  .ipo-card { padding:12px; border-radius:12px; }
+  .ipo-title { font-size:18px; }
+  .ipo-table div { font-size:14px; }
+  .btn-mobile { width:100%; margin-top:10px; }
+}

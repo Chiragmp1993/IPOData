@@ -1,0 +1,20 @@
+
+/* Add these to src/index.css */
+.container-app{
+  max-width:980px;
+  margin:24px auto;
+  padding:18px;
+}
+.ipolist{ padding:8px; }
+.iporow{ align-items:center; padding:14px; border-radius:10px; margin-bottom:8px; background:#fff; border:1px solid #f1f5f9; }
+.iporow:hover{ box-shadow:0 8px 24px rgba(11,37,69,0.06); cursor:pointer; transform:translateY(-2px); transition:all 0.18s ease; }
+.company-logo{ width:56px; height:56px; border-radius:10px; overflow:hidden; display:flex; align-items:center; justify-content:center; }
+.details-card h5{ margin:0; font-weight:600; }
+.timeline{ display:flex; align-items:center; gap:12px; margin-top:12px; }
+.timeline .step{ display:flex; flex-direction:column; align-items:center; font-size:0.8rem; }
+.timeline .bar{ height:4px; background:#e6f3ea; flex:1; border-radius:4px; }
+@media(max-width:600px){
+  .container-app{ padding:12px; margin:8px; }
+  .iporow{ flex-direction:row; gap:12px; padding:12px; }
+  .company-name{ font-size:0.95rem; }
+}
